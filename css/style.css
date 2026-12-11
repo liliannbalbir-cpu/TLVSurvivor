@@ -3,3 +3,16 @@ container{
     align-items: center;
     justify-content: center;
 }
+/* מסגרת המשחק: עד 1280 על 720, ומתכווצת במסך קטן בלי לחתוך */
+iframe {
+    display: block;
+    width: 100%;
+    max-width: 1280px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+    margin: 0 auto;
+}
+.container {
+    max-width: 1300px;
+}
